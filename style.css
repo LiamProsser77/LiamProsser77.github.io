@@ -1,7 +1,6 @@
 body {
-    margin: 0;
-    padding: 8px;
-    background-color: #888888;
+    margin: 8px;
+    background-color: #999999;
     color: #000000;
     font-family: "Times New Roman", Times, serif;
     font-size: 16px;
@@ -16,7 +15,8 @@ center {
 
 table {
     background: transparent;
-    border-color: #666666;
+    border-collapse: separate;
+    border-spacing: 2px;
 }
 
 table[width="760"] {
@@ -30,23 +30,37 @@ table[width="760"] > tbody > tr > td {
 }
 
 th {
-    background-color: #999999;
+    background-color: #888888;
     color: #000000;
-    padding: 6px;
+    padding: 5px;
+    font-weight: bold;
+    border: 2px outset #aaaaaa;
 }
 
 td {
     background: transparent;
     color: #000000;
-    padding: 7px;
+    padding: 6px;
+    border: 1px solid #777777;
 }
 
-h1, h2 {
-    color: #000000;
+h1 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000080;
+}
+
+h2 {
+    font-size: 24px;
+    color: #000080;
+}
+
+p {
+    line-height: normal;
 }
 
 a {
-    color: #0000cc;
+    color: #0000ee;
     text-decoration: underline;
 }
 
@@ -55,15 +69,20 @@ a:visited {
 }
 
 a:hover {
-    color: #cc0000;
+    color: #ff0000;
 }
 
 hr {
     border: 0;
-    border-top: 1px solid #666666;
+    border-top: 2px groove #777777;
 }
 
 img {
     max-width: 100%;
     height: auto;
+    border: 0;
+}
+
+font {
+    font-family: "Times New Roman", Times, serif;
 }
