@@ -1,61 +1,62 @@
 body {
-    margin: 8px;
-    background-color: #b0b0b0;
-    color: #000000;
+    margin: 0;
+    padding: 8px;
+    background-color: #555555;
+    color: #ffffff;
     font-family: "Times New Roman", Times, serif;
     font-size: 16px;
 }
 
 center {
     width: 100%;
-    max-width: none;
     margin: 0;
     padding: 0;
     background: transparent;
 }
 
-h1 {
-    font-family: "Times New Roman", Times, serif;
-    font-size: 30px;
-    color: #000080;
-}
-
-h2 {
-    font-size: 22px;
-    color: #000080;
-}
-
-p {
-    line-height: normal;
-}
-
-a {
-    color: #0000ee;
-    text-decoration: underline;
-}
-
-a:visited {
-    color: #551a8b;
-}
-
-a:hover {
-    color: #ff0000;
-}
-
 table {
-    background-color: #c5c5c5;
-    border: 1px solid #777777;
-    border-spacing: 2px;
+    background-color: #555555;
+    border-color: #777777;
+}
+
+table[width="760"] {
+    width: 100%;
+    border: 0;
+    background: transparent;
+}
+
+table[width="760"] > tbody > tr > td {
+    background: transparent;
+    border: 0;
 }
 
 th {
-    background-color: #999999;
+    background-color: #444444;
+    color: white;
     padding: 6px;
 }
 
 td {
-    background-color: #d0d0d0;
+    background-color: #555555;
+    color: white;
     padding: 7px;
+}
+
+h1, h2 {
+    color: white;
+}
+
+a {
+    color: #b9caff;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #d4baff;
+}
+
+a:hover {
+    color: #ffffff;
 }
 
 hr {
@@ -66,8 +67,4 @@ hr {
 img {
     max-width: 100%;
     height: auto;
-}
-
-small {
-    font-size: 12px;
 }
