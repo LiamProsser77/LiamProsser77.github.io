@@ -1,8 +1,8 @@
 body {
     margin: 0;
     padding: 8px;
-    background-color: #555555;
-    color: #ffffff;
+    background-color: #888888;
+    color: #000000;
     font-family: "Times New Roman", Times, serif;
     font-size: 16px;
 }
@@ -15,14 +15,13 @@ center {
 }
 
 table {
-    background-color: #555555;
-    border-color: #777777;
+    background: transparent;
+    border-color: #666666;
 }
 
 table[width="760"] {
     width: 100%;
     border: 0;
-    background: transparent;
 }
 
 table[width="760"] > tbody > tr > td {
@@ -31,37 +30,37 @@ table[width="760"] > tbody > tr > td {
 }
 
 th {
-    background-color: #444444;
-    color: white;
+    background-color: #777777;
+    color: #000000;
     padding: 6px;
 }
 
 td {
-    background-color: #555555;
-    color: white;
+    background: transparent;
+    color: #000000;
     padding: 7px;
 }
 
 h1, h2 {
-    color: white;
+    color: #000000;
 }
 
 a {
-    color: #b9caff;
+    color: #0000cc;
     text-decoration: underline;
 }
 
 a:visited {
-    color: #d4baff;
+    color: #551a8b;
 }
 
 a:hover {
-    color: #ffffff;
+    color: #cc0000;
 }
 
 hr {
     border: 0;
-    border-top: 1px solid #777777;
+    border-top: 1px solid #666666;
 }
 
 img {
